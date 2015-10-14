@@ -37,15 +37,15 @@ Welcome to the GIT-Commands wiki!
 `git pull --rebase origin BRANCH-NAME`
 
 // To change last commit message  
-`git commit --amend` 
+`git commit --amend`  
 `git push origin BRANCH-NAME -f`
 
 // To revert previous commits from last(count of ^ indicates that those number of recent commits you want to delete). If you want to revert last 2 commits give HEAD^^.  
-`git reset --hard HEAD^`
+`git reset --hard HEAD^`  
 // To get the reverted commits back(give branch-name or master whose commits you reverted.) This will get the reverted commits only if you not used git push origin BRANCH-NAME -f  
-`git reset --hard origin/BRANCH_NAME`
+`git reset --hard origin/BRANCH_NAME`  
 // To force push those revertion of commits to branch or master(for whose commits you done changes). Once this is done you can not get the reverted commit back.  
-`git push origin BRANCH-NAME -f`
+`git push origin BRANCH-NAME -f`  
 
 
 

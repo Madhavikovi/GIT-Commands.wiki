@@ -1,6 +1,7 @@
 Welcome to the GIT-Commands wiki!
 
 // To dump the repo code from github
+
 `git clone URL`
 
 // To pull code from master branch. It will get all branches also at that repo if anything missing.

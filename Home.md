@@ -37,7 +37,7 @@ Welcome to the GIT-Commands wiki!
 `git pull --rebase origin BRANCH-NAME`
 
 // To change last commit message  
-`git commit --amend`
+`git commit --amend` 
 `git push origin BRANCH-NAME -f`
 
 // To revert previous commits from last(count of ^ indicates that those number of recent commits you want to delete). If you want to revert last 2 commits give HEAD^^.  

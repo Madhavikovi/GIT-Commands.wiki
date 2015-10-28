@@ -47,6 +47,7 @@ Welcome to the GIT-Commands wiki!
 // To force push those revertion of commits to branch or master(for whose commits you done changes). Once this is done you can not get the reverted commit back.  
 `git push origin BRANCH-NAME -f`  
 
-
-
+#Referrals
+simple site having actual needed things
+<http://gitref.org/remotes/>
 
